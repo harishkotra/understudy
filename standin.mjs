@@ -137,31 +137,6 @@ const server = http.createServer((req, res) => {
     res.end(JSON.stringify(obj));
   };
   if (url.pathname === '/health') return json(200, { ok: true, duty: DUTY });
-  if (url.pathname === '/llm') {
-    import('./lib/gw.mjs').then(async (g) => {
-      const c = ((await g.listConnectors(true)).connections || []).find((x) => x.provider === 'custom_api');
-      const base = c ? g.baseUrl(c).replace(/\/+$/, '') : '';
-      const out = { base, tries: [] };
-      for (const p of ['/chat/completions', '/v1/chat/completions']) {
-        const r = await fetch(base + p, {
-          method: 'POST',
-          headers: { 'content-type': 'application/json', accept: 'application/json' },
-          body: JSON.stringify({ model: 'particle-1', max_tokens: 24, messages: [{ role: 'user', content: 'hi' }] }),
-        }).catch((e) => ({ status: -1, text: () => String(e.message) }));
-        const t = await r.text();
-        out.tries.push([p, r.status, t.slice(0, 90)]);
-      }
-      json(200, out);
-    });
-    return undefined;
-  }
-  if (url.pathname === '/llmfull') {
-    import('./lib/llm.mjs')
-      .then((l) => l.complete('You are terse.', 'Say hello in three words.', { maxTokens: 40 }))
-      .then((out) => json(200, { ok: true, out: out.slice(0, 120) }))
-      .catch((e) => json(500, { ok: false, err: String(e.message).slice(0, 300) }));
-    return undefined;
-  }
   if (url.pathname === '/status') return json(200, state);
   if (url.pathname === '/duty' && req.method === 'POST') {
     let raw = '';
