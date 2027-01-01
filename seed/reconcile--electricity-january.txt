@@ -1,0 +1,12 @@
+Statement of account: electricity
+Provider: State Power Distribution Company
+Consumer number: 4410-9921-77
+Billing period: 1 December 2026 to 31 December 2026
+Units consumed: 412 kWh
+Amount due: 4,210 rupees
+Due date: 12 January 2027
+Late payment fee: 120 rupees, applied from 13 January 2027
+Disconnection review: after 27 January 2027
+Autopay: not enabled
+Previous bill: 3,880 rupees, paid on 9 December 2026
+Note: the meter reading on 28 December 2026 was taken with the inverter load excluded by mistake. A revision has been requested under reference SP-2026-88213.

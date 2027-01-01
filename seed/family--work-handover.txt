@@ -1,0 +1,10 @@
+Work handover
+Manager: Ravi (engineering)
+Leave filed: 5 January to 22 January 2027, approved with a note that it may extend
+Live commitments:
+- Release 2.4 ships 14 January. Acceptance criteria are signed off. The only open item is the migration dry run, owned by Sneha since 20 December.
+- The vendor security questionnaire is due to procurement on 9 January. Draft answers are in the shared folder, unanswered questions marked in red.
+- Monthly metrics email goes out on the first working day. Template is in the team drive, numbers come from the dashboard export.
+Standing meetings I usually run: Tuesday planning, Thursday review. Both have stand-ins already named; they only need the agenda doc shared.
+Do not agree to new scope before 22 January. If Ravi pushes, the answer is that the dates were agreed before the leave and can be revisited after.
+Personal admin that must not slip: the insurance appeal, deadline 17 January. It is in the briefcase and it outranks everything at work.

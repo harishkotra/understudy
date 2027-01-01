@@ -1,0 +1,11 @@
+Health insurance claim decision
+Insurer: National Health Assurance
+Policy: family floater, policy number ending 8820
+Claim reference: NHA-CL-2026-114532
+Treatment: hospital admission 14 to 19 November 2026, lumbar disc surgery
+Claimed amount: 2,84,500 rupees
+Decision: rejected
+Reason given: clause 4.2, pre-existing condition within the 24 month waiting period. The insurer states the condition was first diagnosed in March 2025 based on a consultation note in the submitted file.
+Correction in the file: the March 2025 note records back pain with no imaging and no diagnosis. The MRI that established the diagnosis is dated 2 October 2026, after the waiting period ended on 30 September 2026.
+Appeal window: 30 days from the decision letter dated 18 December 2026, so the last valid date is 17 January 2027.
+Appeal channel: written appeal to the grievance cell, with the MRI report, the March 2025 consultation note, and a covering letter. Escalation after 30 days goes to the insurance ombudsman.

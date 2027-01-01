@@ -1,0 +1,11 @@
+Loan account summary
+Lender: HDFC Bank
+Loan type: home loan, floating rate
+Loan account: ending 4471
+EMI amount: 38,940 rupees
+Debit date: 5th of every month
+Outstanding principal as of 31 December 2026: 41,20,600 rupees
+Rate: 8.45 percent, reset due April 2027
+Standing instruction: active, debits from salary account ending 2233. Balance on 30 December 2026 was 61,240 rupees, enough for the 5 January EMI.
+Insurance bundled with the loan: home loan protector cover, premium 6,120 rupees, due 20 January 2027, pays out only for terminal illness or death.
+Note: the lender requires a written request, not a phone call, for any EMI holiday.
