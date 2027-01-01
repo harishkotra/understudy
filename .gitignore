@@ -2,3 +2,10 @@ node_modules
 state
 *.log
 .DS_Store
+demo/s*.mp4
+demo/silent.mp4
+demo/card*.mp4
+demo/*.png
+demo/*.aiff
+demo/*.wav
+demo/chk*.png
